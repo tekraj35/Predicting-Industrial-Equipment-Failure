@@ -1,0 +1,23 @@
+{
+  "model": "RF",
+  "features": [
+    "air_temp",
+    "process_temp",
+    "rpm",
+    "torque",
+    "tool_wear",
+    "type_H",
+    "type_L",
+    "type_M",
+    "temp_diff",
+    "power",
+    "wear_torque"
+  ],
+  "threshold": 0.4099999999999999,
+  "params": {
+    "n_estimators": 400,
+    "max_depth": 12,
+    "min_samples_leaf": 1,
+    "max_features": 0.5
+  }
+}
